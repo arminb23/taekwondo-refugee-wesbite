@@ -3,188 +3,381 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Refugee Taekwondo Team</title>
+    <title>United High Performance Team</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- Header -->
+    <!-- Navigation -->
     <header>
-        <img src="logo.png" alt="Refugee Taekwondo Team Logo">
-
+        
         <nav>
-            <button>Menü</button>
+            <div class="logo">
+                <img src="logo.png" alt="Logo">
+            </div>
+
+            <ul>
+                <li><a href="#">Ausgangslage</a></li>
+                <li><a href="#">Ziel</a></li>
+                <li><a href="#">Ethik</a></li>
+                <li><a href="#">Benefits</a></li>
+                <li><a href="#">Engagement</a></li>
+            </ul>
+
+            <div class="language">Deutsch</div>
         </nav>
     </header>
 
-
     <!-- Hero Section -->
-    <main>
+    <section class="hero">
+        <div class="overlay"></div>
 
-        <section>
-            <img src="hero-image.jpg" alt="Taekwondo Athletinnen und Athleten">
+        <div class="hero-content">
+            <p class="subtitle">SWISS TAEKWONDO REFUGEE TEAM</p>
 
-            <h1>United High Performance Team</h1>
+            <h1>
+                United High <br>
+                Performance Team
+            </h1>
 
-            <p>
-                Unterstützung und Förderung von talentierten Athletinnen und Athleten.
+            <p class="description">
+                Chancen durch Sport. Würde durch Wettkampf.
+                Ein Team, das Grenzen überwindet.
             </p>
 
-            <button>Team entdecken</button>
-        </section>
+            <a href="#" class="btn">Team unterstützen</a>
+        </div>
+    </section>
 
+    <!-- Ausgangslage -->
+    <section class="about">
+        <span class="section-title">AUSGANGSLAGE</span>
 
-        <!-- Vorstellung -->
-        <section>
-            <h2>Starke Athletinnen. Stärkere Geschichten.</h2>
+        <h2>
+            Starke Athleten.<br>
+            <span>Schwache Strukturen.</span>
+        </h2>
 
-            <p>
-                Das Refugee Taekwondo Team unterstützt junge Talente und gibt ihnen
-                die Möglichkeit, sich sportlich und persönlich weiterzuentwickeln.
-            </p>
-        </section>
+        <p class="intro">
+            Swiss Taekwondo fördert zahlreiche internationale
+            Spitzensportler:innen, darunter Flüchtlinge,
+            Menschen mit Migrationshintergrund, die entscheidend
+            zum Leistungsniveau des nationalen Trainingsbetriebs beitragen.
+        </p>
 
-
-        <!-- Mission -->
-        <section>
-            <h2>Ein Team. Ohne Wenn und Aber.</h2>
-
-            <p>
-                Unser Ziel ist es, Athletinnen und Athleten unabhängig von ihrer
-                Herkunft eine faire Chance zu geben.
-            </p>
-        </section>
-
-
-        <!-- Highlight Box -->
-        <section>
-            <article>
-                <h3>Unsere Vision</h3>
-
-                <p>
-                    Förderung von Leistungssport, Integration und Teamgeist.
-                </p>
-
-                <ul>
-                    <li>Sportliche Entwicklung</li>
-                    <li>Mentoring und Unterstützung</li>
-                    <li>Internationale Chancen</li>
-                </ul>
-            </article>
-        </section>
-
-
-        <!-- Weitere Inhalte -->
-        <section>
-            <h2>Leistung und Verantwortung</h2>
-
-            <p>
-                Das Team arbeitet gemeinsam an sportlichen Erfolgen und
-                gesellschaftlicher Verantwortung.
-            </p>
-        </section>
-
-
-        <!-- Unterstützungsbereich -->
-        <section>
-            <h2>Bleib dabei</h2>
-
-            <p>
-                Unterstütze unsere Athletinnen und Athleten auf ihrem Weg.
-            </p>
-
-            <button>Mitmachen</button>
-        </section>
-
-
-        <!-- FAQ / Informationen -->
-        <section>
-            <h2>Für Athletinnen: Endlich fairer Zugang</h2>
-
-            <article>
-                <h3>Wie kann ich teilnehmen?</h3>
-                <p>
-                    Kontaktiere uns über das Formular auf dieser Webseite.
-                </p>
-            </article>
-
-            <article>
-                <h3>Welche Voraussetzungen gibt es?</h3>
-                <p>
-                    Motivation und sportliches Interesse stehen im Vordergrund.
-                </p>
-            </article>
-        </section>
-
-
-        <!-- Schweiz Bereich -->
-        <section>
-            <h2>Für die Schweiz: Stärker durch Vielfalt im Training</h2>
-
-            <p>
-                Das Projekt stärkt den Sport und schafft neue Perspektiven
-                für junge Menschen.
-            </p>
-        </section>
-
-
-        <!-- Partner -->
-        <section>
-            <h2>Unsere Partner & Träger</h2>
-
-            <article>
-                <img src="partner1.png" alt="Partner Logo">
-            </article>
-
-            <article>
-                <img src="partner2.png" alt="Partner Logo">
-            </article>
-
-            <article>
-                <img src="partner3.png" alt="Partner Logo">
-            </article>
-        </section>
-
-
-        <!-- Kontaktformular -->
-        <section>
-            <h2>Kontakt</h2>
-
-            <form>
-
-                <label for="vorname">Vorname</label>
-                <input type="text" id="vorname" name="vorname">
-
-                <label for="nachname">Nachname</label>
-                <input type="text" id="nachname" name="nachname">
-
-                <label for="email">E-Mail</label>
-                <input type="email" id="email" name="email">
-
-                <label for="nachricht">Nachricht</label>
-                <textarea id="nachricht" name="nachricht"></textarea>
-
-                <button type="submit">
-                    Nachricht senden
-                </button>
-
-            </form>
-        </section>
-
-    </main>
-
-
-    <!-- Footer -->
-    <footer>
-        <img src="logo-footer.png" alt="Logo">
-
-        <p>© Refugee Taekwondo Team</p>
-
-        <nav>
-            <a href="#">Instagram</a>
-            <a href="#">Facebook</a>
-        </nav>
-    </footer>
+        <p>
+            Das Hochleistungssystem von Swiss Taekwondo richtet sich
+            primär an Schweizer Nationalkader-Athlet:innen.
+            Gleichzeitig trainieren im selben Umfeld zahlreiche
+            internationale Athlet:innen als Trainingspartner:innen.
+        </p>
+    </section>
 
 </body>
 </html>
+
+<!-- ZIEL -->
+<section class="section">
+    <span class="section-label">ZIEL</span>
+
+    <h2>
+        Ein Team.<br>
+        <span>Ohne Wenn und Aber.</span>
+    </h2>
+
+    <p class="highlight-text">
+        Das United High Performance Team schafft einen klaren,
+        leistungsorientierten Rahmen für internationale und geflüchtete
+        Athlet:innen als integrierten Bestandteil des Schweizer
+        Spitzensportsystems im Taekwondo.
+    </p>
+
+    <p class="text">
+        Das UHP Team ist keine zweite Nationalmannschaft.
+        Es ist eine strukturierte Erweiterung des bestehenden HUB-Modells.
+        Ziel ist es, allen Athlet:innen, die zum Hochleistungssystem beitragen,
+        einen fairen, transparenten und nachhaltigen Entwicklungsrahmen zu bieten.
+    </p>
+
+    <div class="info-box">
+        <h3>Das UHP Team schafft:</h3>
+
+        <ul>
+            <li>Eine transparente, leistungsbasierte Aufnahme- und Entwicklungsstruktur</li>
+            <li>Individualisierte Unterstützung</li>
+            <li>Recht auf Teilnahme an Parallelbetrieben</li>
+            <li>Klare Perspektiven im olympischen Ambitionsniveau</li>
+            <li>Berücksichtigung bestehender Leistungen</li>
+        </ul>
+
+        <p>
+            <strong>
+                Das Ziel ist nicht Separation, sondern Stärkung:
+                Ein Hochleistungssystem, das alle Athlet:innen einschliesst,
+                die es tragen.
+            </strong>
+        </p>
+    </div>
+</section>
+
+<!-- ETHIK -->
+<section class="section">
+    <span class="section-label">ETHIK</span>
+
+    <h2>
+        Leistung und Verantwortung.<br>
+        <strong>Kein Widerspruch.</strong>
+    </h2>
+
+    <p class="highlight-text">
+        Swiss Taekwondo bekennt sich zu einer klaren Haltung:
+        Wer im System trainiert, soll fair behandelt werden,
+        unabhängig von Pass oder Herkunft.
+    </p>
+
+    <p class="text">
+        Sportliche Exzellenz und soziale Verantwortung sind keine Gegensätze.
+        Für Swiss Taekwondo gehören sie untrennbar zusammen.
+        Das UHP Team setzt diese Überzeugung in eine konkrete,
+        faire und strukturierte Praxis um.
+    </p>
+
+    <div class="info-box">
+        <h3>Die Grundsätze:</h3>
+
+        <ul>
+            <li>Ein System, eine Kultur</li>
+            <li>Leistungsbasierte Aufnahme</li>
+            <li>Transparente Finanzierungstrennung</li>
+            <li>Individualisierte Unterstützung</li>
+        </ul>
+
+        <p>
+            <strong>
+                Swiss Taekwondo ist überzeugt, dass Spitzenleistung
+                und soziale Integrität einander nicht ausschliessen,
+                sondern sich gegenseitig stärken.
+            </strong>
+        </p>
+    </div>
+</section>
+
+<section class="engagement">
+
+    <span class="section-tag">NEWSLETTER & ENGAGEMENT</span>
+
+    <h2>
+        Bleib dabei.<br>
+        <strong>Sei der Unterschied.</strong>
+    </h2>
+
+    <p class="intro">
+        Das UHP Team braucht Unterstützung – sportlich, finanziell und menschlich.
+        Melde dich für unseren Newsletter an und sei Teil der Lösung.
+    </p>
+
+    <p class="text">
+        Das United High Performance Team ist ein lebendiges Projekt,
+        und es lebt von Menschen, die hinter seiner Idee stehen.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Weitersagen</h3>
+            <p>
+                Teile das Projekt in deinem Netzwerk.
+                Jede Stimme hilft, das UHP Team bekannter zu machen.
+            </p>
+
+            <div class="socials">
+                <a href="#">📷</a>
+                <a href="#">📘</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Partner & Sponsor werden</h3>
+            <p>
+                Das UHP Team sucht engagierte Unternehmen,
+                Stiftungen und Einzelpersonen.
+            </p>
+
+            <a href="#" class="btn-white">
+                Mail an das UHP Team
+            </a>
+
+            <p class="small-text">
+                Nehmen Sie mit uns Kontakt auf.
+                Wir freuen uns über Interesse.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="newsletter-box">
+
+        <h3>Newsletter abonnieren</h3>
+
+        <p>
+            Erhalte Updates über Athleten, Projekte und Erfolge direkt in dein Postfach.
+        </p>
+
+        <form>
+            <input
+                type="email"
+                placeholder="Ihre E-Mail-Adresse"
+            >
+
+            <button type="submit">
+                Anmelden
+            </button>
+
+            <label class="checkbox">
+                <input type="checkbox">
+                Ich stimme dem Datenschutz zu.
+            </label>
+        </form>
+
+    </div>
+
+</section>
+
+<!-- ATHLETEN KARTEN -->
+<section class="athletes">
+
+    <div class="athlete-card">
+        <div class="image-placeholder"></div>
+
+        <div class="card-content">
+            <span>TEAM</span>
+            <p>bis 56 kg · 2005 | Afghanistan</p>
+
+            <h3>
+                «Auf der Matte zählt nur,
+                wer du bist – nicht,
+                woher du kommst.»
+            </h3>
+        </div>
+    </div>
+
+    <div class="athlete-card">
+        <div class="image-placeholder"></div>
+
+        <div class="card-content">
+            <span>TEAM</span>
+            <p>bis 58 kg · 2005 | Afghanistan</p>
+
+            <h3>
+                «Auf der Matte zählt nur,
+                wer du bist – nicht,
+                woher du kommst.»
+            </h3>
+        </div>
+    </div>
+
+    <div class="athlete-card">
+        <div class="image-placeholder"></div>
+
+        <div class="card-content">
+            <span>TEAM</span>
+            <p>bis 58 kg · 2005 | Afghanistan</p>
+
+            <h3>
+                «Auf der Matte zählt nur,
+                wer du bist – nicht,
+                woher du kommst.»
+            </h3>
+        </div>
+    </div>
+
+</section>
+
+<!-- BENEFITS SCHWEIZ -->
+<section class="benefits-ch">
+
+    <span>BENEFITS | FÜR DIE SCHWEIZ</span>
+
+    <h2>
+        Für die Schweiz:
+        <strong>Stärker durch Vielfalt und Erfahrung.</strong>
+    </h2>
+
+    <p class="intro">
+        Das UHP Team stärkt den gesamten Schweizer Taekwondo-Sport
+        und positioniert die Schweiz als Vorbild für inklusiven Spitzensport.
+    </p>
+
+    <p>
+        Durch gemeinsame Trainingsbetriebe und internationale Perspektiven
+        stärkt das Team die Qualität des Systems.
+    </p>
+
+</section>
+
+<!-- PARTNER -->
+<section class="partners">
+
+    <span>NEWSLETTER & ENGAGEMENT</span>
+
+    <h2>Unsere Partner & Träger</h2>
+
+    <div class="partner-grid">
+
+        <div class="partner">
+            <img src="partner1.png" alt="">
+            <h3>Leistungszentrum Bern</h3>
+            <p>Träger & Leistungszentrum</p>
+        </div>
+
+        <div class="partner">
+            <img src="partner2.png" alt="">
+            <h3>Coubertin Meets Dunant</h3>
+            <p>Partner & Stiftung</p>
+        </div>
+
+        <div class="partner">
+            <img src="partner3.png" alt="">
+            <h3>Swiss Taekwondo</h3>
+            <p>Nationalverband</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FORMULAR -->
+<section class="contact">
+
+    <img src="logo-white.png" class="footer-logo" alt="">
+
+    <form>
+
+        <div class="row">
+            <input type="text" placeholder="Vorname">
+            <input type="text" placeholder="Nachname">
+        </div>
+
+        <div class="row">
+            <input type="text" placeholder="Organisation">
+            <input type="text" placeholder="Ihre Nachricht">
+        </div>
+
+        <input type="email" placeholder="E-Mail-Adresse">
+
+        <label>
+            <input type="checkbox">
+            Ich stimme der Datenschutzerklärung zu.
+        </label>
+
+        <label>
+            <input type="checkbox">
+            Ich möchte den Newsletter erhalten.
+        </label>
+
+        <button>Senden</button>
+
+    </form>
+
+</section>
